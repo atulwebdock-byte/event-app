@@ -45,7 +45,7 @@ function Logo(props: LogoProps) {
 					</Typography>
 				</div>
 			</div>
-			{/* <MainProjectSelection /> */}
+			<MainProjectSelection />
 		</Root>
 	);
 }

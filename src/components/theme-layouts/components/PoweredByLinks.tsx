@@ -28,7 +28,7 @@ function PoweredByLinks() {
 			animate="show"
 			className="flex items-center gap-1 overflow-hidden"
 		>
-			{/* <Tooltip
+			<Tooltip
 				title="React"
 				placement="top"
 			>
@@ -159,7 +159,7 @@ function PoweredByLinks() {
 						<span className="react-text text-sm text-xs font-semibold">TS</span>
 					</Box>
 				</IconButton>
-			</Tooltip> */}
+			</Tooltip>
 		</Box>
 	);
 }

@@ -9,7 +9,7 @@ function DemoLayoutFooterContent() {
 	return (
 		<>
 			<div className="flex flex-auto shrink-0 gap-2">
-				
+				<PurchaseButton />
 				<DocumentationButton />
 			</div>
 
